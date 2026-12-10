@@ -48,11 +48,18 @@ I'm a builder who is happy about my work.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/run-llama/llama_index/pulls?q=is%3Apr+author%3Ayarikama+is%3Amerged">LlamaIndex Contributions</a></strong><br/>
-      <sub><em>Open Source · 15K+ ⭐</em></sub>
-      <p>14 merged PRs with bug fixes and new integrations, including Bedrock, Claude, and the MCP client.</p>
+      <strong><a href="https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Ayarikama+is%3Amerged">vLLM Contributions</a></strong><br/>
+      <sub><em>Open Source · 95K+ ⭐</em></sub>
+      <p>7 merged PRs fixing how vLLM reads multimodal inputs: video fps, NumPy and tensor images, and PIL frames, across Qwen3-VL, GLM and more.</p>
     </td>
     <td width="50%" valign="top">
+      <strong><a href="https://github.com/run-llama/llama_index/pulls?q=is%3Apr+author%3Ayarikama+is%3Amerged">LlamaIndex Contributions</a></strong><br/>
+      <sub><em>Open Source · 50K+ ⭐</em></sub>
+      <p>14 merged PRs with bug fixes and new integrations, including Bedrock, Claude, and the MCP client.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <strong>MaiAgent Production Platform</strong><br/>
       <sub><em>Django · FastAPI · LlamaIndex · AWS</em></sub>
       <p>Led the GenAI team at a startup and turned its chatbots into agents with memory, tools, and MCP.</p>
