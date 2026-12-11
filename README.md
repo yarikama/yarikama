@@ -1,7 +1,7 @@
 <h1 align="center">Henry Hsu</h1>
 
 <p align="center">
-  M.C.S. @ Rice (Dec 2026) · Ex-SWE Intern @ Google · Ex-GenAI Team Lead @ MaiAgent
+  M.C.S. @ Rice · Ex-SWE Intern @ Google · Ex-GenAI Team Lead @ MaiAgent
 </p>
 
 <p align="center">
